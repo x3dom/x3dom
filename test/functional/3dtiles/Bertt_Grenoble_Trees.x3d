@@ -2,7 +2,7 @@
 <!DOCTYPE X3D PUBLIC "ISO//Web3D//DTD X3D 3.3//EN" "http://www.web3d.org/specifications/x3d-3.3.dtd">
 <X3D profile='Immersive' version='3.3' xmlns:xsd='http://www.w3.org/2001/XMLSchema-instance' xsd:noNamespaceSchemaLocation='http://www.web3d.org/specifications/x3d-3.0.xsd'>
 	<Scene>
-            <GeoViewpoint headlight="true" 
+            <GeoViewpoint  
                 orientation='-1 0 0 1.57'
                 centerOfRotation="45.1434 5.72958 300"
                 position="45.1434 5.72958 5000"
